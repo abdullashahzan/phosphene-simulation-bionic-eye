@@ -246,7 +246,7 @@ Computer Engineering Student
 King Khalid University, Saudi Arabia
 
 - 🌐 [GitHub](https://github.com/abdullashahzan)
-- 📧 Email: shahzan@example.com
+- 📧 Email: abdullashahzan@gmail.com
 
 ---
 
@@ -257,7 +257,3 @@ King Khalid University, Saudi Arabia
 Every improvement in simulation brings us closer to helping blind people see. This simulator is one step on that journey.
 
 ---
-
-<p align="center">
-  Made with ❤️ for the blind community 👁️
-</p>
